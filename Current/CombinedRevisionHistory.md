@@ -2,17 +2,17 @@
 
 # Combined Revision History
 
-Generated: 2026-11-23 21:06:44+00:00
+Generated: 2026-11-30 22:17:15+00:00
 
 ## Summary
 
 | StigDisplayName | CurrentVersion | PreviousVersion | ChangedCount | AddedCount | RemovedCount | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| [ASD STIG](#asd_stig) | V6R5<br />2026-08-25 <sup>✨</sup> | V6R4<br />2025-09-09 | 63 | 0 | 0 | Compared successfully. |
+| [ASD STIG](#asd_stig) | V6R5<br />2026-08-25 | V6R4<br />2025-09-09 | 63 | 0 | 0 | Compared successfully. |
 | [Cloud Computing SRG](#cloud_computing_srg) | Y26M06<br />2024-12-20, 2025-08-13 | Y25M12<br />2024-12-20, 2025-08-13 | 0 | 0 | 0 | Compared successfully. |
 | [Container Platform SRG](#container_platform_srg) | V2R5<br />2026-09-01 <sup>✨</sup> | V2R4<br />2025-09-10 | 16 | 0 | 0 | Compared successfully. |
 | [IDPS SRG](#idps_srg) | V3R4<br />2025-09-22 | V3R3<br />2025-05-19 | 17 | 2 | 0 | Compared successfully. |
-| [MS Azure SQL DB STIG](#ms_azure_sql_db_stig) | V2R4<br />2026-08-25 <sup>✨</sup> | V2R3<br />2025-06-11 | 11 | 0 | 0 | Compared successfully. |
+| [MS Azure SQL DB STIG](#ms_azure_sql_db_stig) | V2R4<br />2026-08-25 | V2R3<br />2025-06-11 | 11 | 0 | 0 | Compared successfully. |
 | [MS Defender Antivirus STIG](#ms_defender_antivirus) | V2R10<br />2026-09-02 <sup>✨</sup> | V2R9<br />2026-05-08 | 12 | 0 | 0 | Compared successfully. |
 | [MS DotNet Framework 4-0 STIG](#ms_dot_net_framework) | V2R9<br />2026-05-13 | V2R8<br />2026-02-12 | 0 | 1 | 0 | Compared successfully. |
 | [MS Edge STIG](#ms_edge_stig) | V2R5<br />2026-02-25 | V2R4<br />2025-12-11 | 0 | 1 | 0 | Compared successfully. |
