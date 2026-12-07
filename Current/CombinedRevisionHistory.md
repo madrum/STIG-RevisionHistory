@@ -2,7 +2,7 @@
 
 # Combined Revision History
 
-Generated: 2026-11-30 22:17:15+00:00
+Generated: 2026-12-07 22:41:42+00:00
 
 ## Summary
 
@@ -10,20 +10,18 @@ Generated: 2026-11-30 22:17:15+00:00
 | --- | --- | --- | --- | --- | --- | --- |
 | [ASD STIG](#asd_stig) | V6R5<br />2026-08-25 | V6R4<br />2025-09-09 | 63 | 0 | 0 | Compared successfully. |
 | [Cloud Computing SRG](#cloud_computing_srg) | Y26M06<br />2024-12-20, 2025-08-13 | Y25M12<br />2024-12-20, 2025-08-13 | 0 | 0 | 0 | Compared successfully. |
-| [Container Platform SRG](#container_platform_srg) | V2R5<br />2026-09-01 <sup>✨</sup> | V2R4<br />2025-09-10 | 16 | 0 | 0 | Compared successfully. |
+| [Container Platform SRG](#container_platform_srg) | V2R5<br />2026-09-01 | V2R4<br />2025-09-10 | 16 | 0 | 0 | Compared successfully. |
 | [IDPS SRG](#idps_srg) | V3R4<br />2025-09-22 | V3R3<br />2025-05-19 | 17 | 2 | 0 | Compared successfully. |
 | [MS Azure SQL DB STIG](#ms_azure_sql_db_stig) | V2R4<br />2026-08-25 | V2R3<br />2025-06-11 | 11 | 0 | 0 | Compared successfully. |
-| [MS Defender Antivirus STIG](#ms_defender_antivirus) | V2R10<br />2026-09-02 <sup>✨</sup> | V2R9<br />2026-05-08 | 12 | 0 | 0 | Compared successfully. |
+| [MS Defender Antivirus STIG](#ms_defender_antivirus) | V2R10<br />2026-09-02 | V2R9<br />2026-05-08 | 12 | 0 | 0 | Compared successfully. |
 | [MS DotNet Framework 4-0 STIG](#ms_dot_net_framework) | V2R9<br />2026-05-13 | V2R8<br />2026-02-12 | 0 | 1 | 0 | Compared successfully. |
 | [MS Edge STIG](#ms_edge_stig) | V2R5<br />2026-02-25 | V2R4<br />2025-12-11 | 0 | 1 | 0 | Compared successfully. |
-| [MS Entra ID STIG](#ms_entra_id_stig) | V1R2<br />2026-09-03 <sup>✨</sup> | V1R1<br />2025-03-17 | 3 | 0 | 0 | Compared successfully. |
+| [MS Entra ID STIG](#ms_entra_id_stig) | V1R2<br />2026-09-03 | V1R1<br />2025-03-17 | 3 | 0 | 0 | Compared successfully. |
 | [MS IE11 STIG](#ie_11_stig) | V2R7<br />2026-02-24 | V2R6<br />2025-11-25 | 1 | 0 | 0 | Compared successfully. |
 | [MS Intune MDM Service Desktop Mobile STIG](#ms_intune_mdm_service_desktop_mobile_stig) | Y26M07<br />2026-05-27 | Y25M04<br />2025-05-08 | 2 | 1 | 0 | Compared successfully. |
 | [Microsoft Windows 11 STIG](#microsoft_windows_11_stig) | V2R9<br />2026-08-06 | V2R8<br />2026-05-19 | 13 | 1 | 0 | Compared successfully. |
 | [Network Infrastructure Policy STIG](#network_infrastructure_policy_stig) | V10R7<br />2024-08-02 |  | 0 | 0 | 0 | No previous benchmark version found in Archive. |
 | [Windows Firewall with Advanced Security STIG](#windows_firewall_with_advanced_security) | V2R2<br />2023-08-23 |  | 0 | 0 | 0 | No previous benchmark version found in Archive. |
-
-Legend: ✨ Current version updated within the last 3 months.
 
 ---
 
